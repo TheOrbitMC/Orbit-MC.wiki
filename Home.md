@@ -1,0 +1,1 @@
+Welcome to the Orbit-MC wiki! Hey guys! I have realized that since I'm not actually coding stuff I do not need to set up the desktop download on my PC. So basically you have to put your code into here and yeah.
